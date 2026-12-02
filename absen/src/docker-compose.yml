@@ -1,0 +1,12 @@
+services:
+  absen:
+    build: .
+    image: absen
+    restart: unless-stopped
+    environment:
+      - TERM=xterm
+    ulimits:
+      nproc: 65535
+      core: 0
+    ports:
+      - "21213:21213"
